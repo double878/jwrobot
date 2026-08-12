@@ -11,3 +11,10 @@
 *.map
 *.sct
 *.tra
+# Keil 编译输出目录
+Objects/
+Listings/
+
+# 忽略压缩包和清理脚本
+*.zip
+keilkill.bat
