@@ -1,0 +1,13 @@
+# Keil MDK 个人配置和临时文件
+*.uvguix.*
+*.bak
+*.dep
+*.crf
+*.o
+*.d
+*.axf
+*.htm
+*.lst
+*.map
+*.sct
+*.tra
